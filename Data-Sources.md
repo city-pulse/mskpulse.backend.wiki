@@ -20,9 +20,9 @@ Estimate: approx. 10k publications per day. Good howto on [habrahabr](http://hab
 
 There are several opportunities:
 
-    - [venues/events](https://developer.foursquare.com/docs/venues/events) - currently supports only music events and movies. But who knows...
-    - [venues/trending](https://developer.foursquare.com/docs/venues/trending) - detecting places, where happens something unusual.
-    - [events/events](https://developer.foursquare.com/docs/events/events) - for the future.
+- [venues/events](https://developer.foursquare.com/docs/venues/events) - currently supports only music events and movies. But who knows...
+- [venues/trending](https://developer.foursquare.com/docs/venues/trending) - detecting places, where happens something unusual.
+- [events/events](https://developer.foursquare.com/docs/events/events) - for the future.
 
 ## What else?
 
