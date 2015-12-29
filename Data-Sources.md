@@ -1,12 +1,12 @@
-# Twitter
+# Twitter #1
 
 Tweets, collected using [statuses/filter](https://dev.twitter.com/streaming/reference/post/statuses/filter) API endpoint. Unfortunately, a very small share of all tweets has actual geo data [Quora, 2012](https://www.quora.com/What-percentage-of-tweets-are-geotagged-What-percentage-of-geotagged-tweets-are-ascribed-to-a-venue).
 
-# Instagram
+# Instagram #2
 
 Currently, the largest datasource of geocoded messages. Data is being collected through [media/search](https://www.instagram.com/developer/endpoints/media/) API endpoint. Hexagonal grid with coordinates is used to scan the whole space.
 
-# VKontakte
+# VKontakte #3
 
 Estimate: approx. 10k publications per day. Good howto on [habrahabr](http://habrahabr.ru/company/meanwhile/blog/206206/).
 
