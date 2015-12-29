@@ -53,3 +53,9 @@ delete
 #### main
 
 move to if __name__
+
+
+Changing networks:
+Twitter - #1
+Instagram - #2
+VKontakte - #3
