@@ -2,6 +2,8 @@
 
 Subscribes to Twitter Stream API, starts get_twitter_media - to get image from tweet, if exists. Handles exceptions.
 
+Add last_upd on init
+
 ### InstagramHelperThread
 
 Handles images from tweets, posted in Instagram. Get requests from redis queue:instagram.
@@ -11,11 +13,14 @@ Handles images from tweets, posted in Instagram. Get requests from redis queue:i
 Looks through instagram locations points and saves new posted messages.
 Data is being processed in get_ig_data.
 
+Add last_upd on init
+
 ### VKCheckinsThread
 
 Uses execute VK API method to find messages around the point.
 
 TBD: use multiple points; rename to VKStreamThread
+Add last_upd on init
 
 ### MskBeatUI
 
