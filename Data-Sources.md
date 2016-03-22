@@ -12,6 +12,10 @@ Estimate: approx. 10k publications per day. Good howto on [habrahabr](http://hab
 
 # Others (plans)
 
+## Periscope
+
+[Periscope](https://medium.com/@matteocontrini/how-to-use-the-public-periscope-stream-api-8dfedc7fe872#.oeota1m9a) has online public streams, that are popular during emergencies and events. Could be used to illustrate smth.
+
 ## Facebook
 
 [Facebook](https://developers.facebook.com/docs/graph-api/using-graph-api) - search available, but not for posts. Only places/events (without geo).
